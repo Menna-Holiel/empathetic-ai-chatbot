@@ -1,6 +1,6 @@
-# 🤗 Empathetic AI Chatbot
+# Empathetic AI Chatbot
 
-🌟 **Project Idea**
+**Project Idea**
 
 Empathetic AI Chatbot is a supportive mental health assistant designed to provide a safe space for reflection and companionship.
 
@@ -19,9 +19,9 @@ It is **not a licensed therapist** and should not be used for diagnosis or crisi
 
 ---
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 
-### 🔹 Backend (FastAPI)
+### Backend (FastAPI)
 
 * **FastAPI** → API backend
 * **LangChain** → Conversational Retrieval Chain (RAG)
@@ -33,14 +33,14 @@ It is **not a licensed therapist** and should not be used for diagnosis or crisi
 * **Transformers (Helsinki-NLP models)** → Translation (Arabic ↔ English)
 * **langdetect** → Detects input language
 
-### 🔹 Frontend (Streamlit)
+### Frontend (Streamlit)
 
 * **Streamlit** → Chat UI with history
 * **JSON-based storage** → Keeps past sessions
 
 ---
 
-## ⚙️ Installation:
+## Installation:
 **install:**
 fastapi
 uvicorn
@@ -57,7 +57,7 @@ transformers
 langdetect
 streamlit
 
-4️⃣ **Set Environment Variables**
+**Set Environment Variables**
 Create a `.env` file in the project root:
 
 ```
@@ -67,7 +67,7 @@ LANGCHAIN_API_KEY=your_langchain_api_key
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 1. **Start Backend (FastAPI)**
 
@@ -82,7 +82,7 @@ streamlit run frontend.py
 ```
 ---
 
-## 📂 Data Source
+## Data Source
 
 `mental_health_resources.json` contains trusted resources (titles, descriptions, categories, and links).
 
@@ -91,5 +91,6 @@ streamlit run frontend.py
 * Stores it in **ChromaDB** for retrieval
 
 ---
+
 
 
