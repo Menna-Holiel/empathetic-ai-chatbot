@@ -23,8 +23,8 @@ from langdetect import detect
 from urllib.parse import urljoin
 
 # --- Configuration ---
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "your_api")
-LANGCHAIN_API_KEY = os.environ.get("LANGCHAIN_API_KEY", "your_api")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+LANGCHAIN_API_KEY = os.environ.get("LANGCHAIN_API_KEY")
 LANGCHAIN_PROJECT = "Mental Health Chatbot"
 JSON_FILE_PATH = "mental_health_resources.json"
 VECTOR_DB_PATH = "./chroma_db"
